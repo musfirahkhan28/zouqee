@@ -1,0 +1,6 @@
+{
+  "name": "Zouqee",
+  "description": "Zouqee — Contemporary Pakistani Eastern and Western apparel storefront with order, inventory, and warehouse management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
